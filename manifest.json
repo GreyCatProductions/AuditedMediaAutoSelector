@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Hotkey Console Command",
+  "version": "1.0",
+  "description": "Run a JS command on hotkey.",
+  "permissions": [
+    "scripting",
+    "activeTab"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "commands": {
+    "run-console-command": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+Y"
+      },
+      "description": "Run my custom console command on this page"
+    }
+  }
+}
